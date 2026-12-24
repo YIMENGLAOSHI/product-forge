@@ -1,6 +1,6 @@
 # product-forge
 
-[![CI](https://github.com/yimeng2026/product-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/yimeng2026/product-forge/actions/workflows/ci.yml)
+[![CI](https://github.com/YIMENGLAOSHI/product-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/YIMENGLAOSHI/product-forge/actions/workflows/ci.yml)
 
 把 AI 产物变成可验证、可交付产品的通用平台。
 
