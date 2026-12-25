@@ -1,5 +1,9 @@
 # product-forge
 
+> [!NOTE]
+> **📌 仓库状态** · 🟢 活跃 · `Python` · 最近推送 2026-12-24 · 提交历史见 [commits](https://github.com/YIMENGLAOSHI/product-forge/commits/main) · **工程枢纽与生态**
+> 🏠 [账户主页](https://github.com/YIMENGLAOSHI) ｜ 🗂 [全目录 garden-index](https://github.com/YIMENGLAOSHI/garden-index) ｜ 📜 [运营登记 garden-registry](https://github.com/YIMENGLAOSHI/garden-registry)
+
 [![CI](https://github.com/YIMENGLAOSHI/product-forge/actions/workflows/ci.yml/badge.svg)](https://github.com/YIMENGLAOSHI/product-forge/actions/workflows/ci.yml)
 
 把 AI 产物变成可验证、可交付产品的通用平台。
