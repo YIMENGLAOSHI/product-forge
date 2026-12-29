@@ -10,7 +10,7 @@ readme = "README.md"
 requires-python = ">=3.10"
 dependencies = [
     "jsonschema>=4.18",
-    "PyYAML>=6.0.4",
+    "PyYAML>=6.0.5",
     "python-docx>=1.1",
     "Pillow>=12.3.0",
 ]
